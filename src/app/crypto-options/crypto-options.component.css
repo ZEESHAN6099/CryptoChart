@@ -1,0 +1,198 @@
+.wrapper {
+  display: flex;
+  width: 100%;
+  padding: 0;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.crypto-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 500px;
+  padding: 2rem;
+  background: var(--card-background);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-lg);
+  transition: transform var(--transition-speed),
+    box-shadow var(--transition-speed);
+  animation: slideInUp 0.6s ease-out;
+}
+
+.crypto-options:hover {
+  transform: translateY(-5px);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  background-color: var(--card-background);
+  font-size: 1rem;
+  transition: all var(--transition-speed);
+  box-sizing: border-box;
+  color: var(--text-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.form-control option {
+  background-color: var(--card-background);
+  color: var(--text-primary);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.875rem 1.75rem;
+  font-weight: 600;
+  border-radius: var(--border-radius-md);
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-speed);
+  text-decoration: none;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  width: 100%;
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+  color: white;
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--primary-dark), #0284c7);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(37, 99, 235, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 99, 235, 0);
+  }
+}
+
+/* Sticky positioning for sidebar */
+.crypto-options {
+  height: fit-content;
+  position: sticky;
+  top: 2rem;
+}
+
+/* Adjust padding for sidebar layout */
+.crypto-options {
+  padding: 1.5rem;
+}
+
+/* Remove max-width constraint for sidebar layout */
+.crypto-options {
+  max-width: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .crypto-options {
+    padding: 1.5rem;
+    margin: 0 1rem;
+  }
+
+  .btn {
+    padding: 0.875rem 1.75rem;
+  }
+
+  .crypto-options {
+    max-width: 100%;
+  }
+}
+
+/* Sticky positioning for sidebar */
+.crypto-options {
+  height: fit-content;
+  position: sticky;
+  top: 2rem;
+}
+
+/* Adjust padding for sidebar layout */
+.crypto-options {
+  padding: 1.5rem;
+}
+
+/* Remove max-width constraint for sidebar layout */
+.crypto-options {
+  max-width: none;
+}
